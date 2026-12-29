@@ -26,7 +26,7 @@ A standard chatbot waits for a message and responds. An agent runs in a **loop**
 | **External reach** | Mostly text generation | APIs, code runners, search, files, DBs |
 | **Failure mode** | Bad or outdated answer | Wrong tool call, infinite loop, side effects |
 
-<img src="image.png" width="200%" alt="Description">
+<img src="assets/image.png" width="200%" alt="Description">
 
 ---
 
